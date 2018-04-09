@@ -1,4 +1,5 @@
-BANNED ITEM LIST  
+**BANNED ITEM LIST  **
+
  
 ID: 2061
 
@@ -889,3 +890,13 @@ Redwood Sapling
 Mod: Natura
 
 Reason: Redwood trees are laggy, this banned item may ban other saplings, contact duhadventure if this is the case, this is not intended.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 7
+
+Bedrock
+
+Mod: Vanilla Minecraft
+
+Reason: Not intended to be obtained.
