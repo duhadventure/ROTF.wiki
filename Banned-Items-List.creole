@@ -900,3 +900,13 @@ Bedrock
 Mod: Vanilla Minecraft
 
 Reason: Not intended to be obtained.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 4622:15
+
+Ender Air Bottle
+
+Mod: Botania
+
+Reason: Bypasses, use the CustomItems version for crafting. 
