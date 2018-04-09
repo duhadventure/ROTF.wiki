@@ -1,4 +1,5 @@
 **Banned Mods**
+
 You are not allowed to use:
 
 X-Ray
@@ -15,6 +16,7 @@ If you know the mod gives you an advantage don't use it.
 
 
 **Allowed Mods**
+
 These mods are allowed on the server. If you don't see a mod you are using or want to use here, ask duhadventure on Github or Discord.
 
 [ArmorStatusHUD](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282347-bspkrs-mods-armorstatushud-directionhud)
