@@ -910,3 +910,12 @@ Ender Air Bottle
 Mod: Botania
 
 Reason: Bypasses, use the CustomItems version for crafting. 
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 509, 740, 758
+
+Fancy Workbench
+
+Mod: Bibliocraft/Woods
+
+Reason: Duping
