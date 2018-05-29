@@ -574,26 +574,6 @@ Reason: Infinite source of void seeds.
 
 --------------------------------------------------------------------------------------------------------------------------
 
-ID: 6203
-
-Curses
-
-Mod: Hardcore Ender Expansion
-
-Reason: Can corrupt playerdata
-
---------------------------------------------------------------------------------------------------------------------------
-
-ID: 6201
-
-Instability Orb
-
-Mod: Hardcore Ender Expansion
-
-Reason: Creates ghost blocks and bypasses protections
-
---------------------------------------------------------------------------------------------------------------------------
-
 ID: 6229
 
 Wand Focus: Heart of Ice
