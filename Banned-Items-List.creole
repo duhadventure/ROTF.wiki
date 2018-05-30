@@ -889,3 +889,58 @@ Fancy Workbench
 Mod: Bibliocraft/Woods
 
 Reason: Duping
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 509, 740, 758
+
+Fancy Workbench
+
+Mod: Bibliocraft/Woods
+
+Reason: Duping
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 6870
+
+Holy Hand Grenade
+
+Mod: Reliquary
+
+Reason: Overpowered
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 6948
+
+Rending Gale
+
+Mod: Reliquary
+
+Reason: Flight
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 6953
+
+Lantern of Paranoia
+
+Mod: Reliquary
+
+Reason: Bypasses protections
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 6860
+
+Shears of Winter
+
+Mod: Reliquary
+
+Reason: Bypasses Protections
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 6944
+
+Upgrade Package
+
+Mod: Better Furnaces
+
+Reason: Can create infinite loop of upgrades, eventually crashing and corrupting data.
+
