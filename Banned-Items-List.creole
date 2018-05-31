@@ -943,4 +943,30 @@ Upgrade Package
 Mod: Better Furnaces
 
 Reason: Can create infinite loop of upgrades, eventually crashing and corrupting data.
+--------------------------------------------------------------------------------------------------------------------------
 
+ID: 1358
+
+Filing Cabinet
+
+Mod: Extra Utils
+
+Reason: Duping
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 1358
+
+Filing Cabinet
+
+Mod: Extra Utils
+
+Reason: Duping
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 4575
+
+Sigil of Magnetism
+
+Mod: Extra Utils
+
+Reason: Duping
