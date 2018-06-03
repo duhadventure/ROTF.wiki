@@ -970,3 +970,12 @@ Sigil of Magnetism
 Mod: Extra Utils
 
 Reason: Duping
+--------------------------------------------------------------------------------------------------------------------------
+
+ID: 2336
+
+Apocathary Mortar
+
+Mod: Reliquary
+
+Reason: Invulnerability potions.
